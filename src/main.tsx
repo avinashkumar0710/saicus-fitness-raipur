@@ -1,7 +1,10 @@
 import {StrictMode} from 'react';
 import {createRoot} from 'react-dom/client';
+import {inject} from '@vercel/analytics';
 import App from './App.tsx';
 import './index.css';
+
+inject();
 
 // Tier 1 Maps JavaScript API auth & tile-quota listener
 (window as unknown as {gm_authFailure?: () => void}).gm_authFailure = () => {
