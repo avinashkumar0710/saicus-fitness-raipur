@@ -1,0 +1,6 @@
+{
+  "name": "Saicus Fitness · VIP Chowk Branch",
+  "description": "Strength, conditioning, and personal training on the 7th Floor of Lalganga Currency Tower, VIP Chowk, Raipur. Open daily until 11 PM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
